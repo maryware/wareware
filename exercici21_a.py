@@ -4,12 +4,12 @@
 
 suma = 0
 contador = 0
-num = int(input("Introdueix un nombre: "))
+num = 1
 while num != 0:
     num = int(input("Introdueix un nombre: "))
     if num % 2 != 0:
         contador += 1
-        if contador == 6:
+        if contador > 5:
             continue
         suma += num
     else:
