@@ -43,4 +43,4 @@ elif mes == 12:
 if resultado:
     print(f"La data {dia}/{mes}/{ano} correcta.")
 else:
-    print(f"La data {dia}/{mes}/{ano} incorrecta.")
+    print(f"La data és incorrecta.")
